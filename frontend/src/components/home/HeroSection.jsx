@@ -151,7 +151,7 @@ export default function HeroSection() {
       </div>
 
       {/* Main Hero Content */}
-      <div className="relative z-10 max-w-[1440px] mx-auto px-3.5 sm:px-14 lg:px-16 pt-4 pb-2 sm:py-12 lg:py-14 sm:min-h-[520px] lg:h-[calc(100vh-74px)] lg:min-h-[560px] flex items-center">
+      <div className="relative z-10 max-w-[1440px] mx-auto px-3.5 sm:px-14 lg:px-16 pt-4 pb-2 sm:py-12 lg:py-14 sm:min-h-[520px] lg:h-[calc(100vh-120px)] lg:min-h-[540px] flex items-center">
         <AnimatePresence initial={false} mode="wait">
           <motion.div
             key={slide.id}
@@ -169,12 +169,12 @@ export default function HeroSection() {
               className="hidden lg:flex flex-col items-center pointer-events-none select-none absolute left-[46%] xl:left-[47%] -top-2"
             >
               <span
-                className="whitespace-pre-line text-center text-[22px] leading-[1.05] text-[#0C1B22]"
+                className="whitespace-pre-line text-center text-[22px] leading-[1.05] text-[#3F2C1E]"
                 style={{ fontFamily: "'Caveat', var(--font-serif), cursive" }}
               >
                 {slide.doodleNote}
               </span>
-              <svg width="42" height="46" viewBox="0 0 42 46" fill="none" className="mt-1 text-[#0C1B22]">
+              <svg width="42" height="46" viewBox="0 0 42 46" fill="none" className="mt-1 text-[#3F2C1E]">
                 <path
                   d="M8 3C11 19 20 31 35 39M35 39L26 41M35 39L32 30"
                   stroke="currentColor"
@@ -192,7 +192,7 @@ export default function HeroSection() {
               viewBox="0 0 28 28"
               fill="none"
               aria-hidden="true"
-              className="hidden xl:block pointer-events-none absolute left-[49.5%] top-[39%] text-[#0C1B22]"
+              className="hidden xl:block pointer-events-none absolute left-[49.5%] top-[39%] text-[#3F2C1E]"
             >
               <path
                 d="M15 22L8 12M21 16L17 4M24 23L26 16"
@@ -204,18 +204,18 @@ export default function HeroSection() {
 
             {/* Left Editorial Copy */}
             <div className="max-w-[490px]">
-              <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#EFF6FF]/95 border border-[#BFDBFE] text-[#1E40AF] text-[10.5px] sm:text-[11.5px] font-bold tracking-wide mb-2.5 sm:mb-4 shadow-xs backdrop-blur-xs">
-                <Leaf className="w-3.5 h-3.5 text-[#2563EB]" strokeWidth={2.2} />
+              <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#FBF7F0]/95 border border-[#E5C9A8] text-[#3F2C1E] text-[10.5px] sm:text-[11.5px] font-bold tracking-wide mb-2.5 sm:mb-4 shadow-xs backdrop-blur-xs">
+                <Leaf className="w-3.5 h-3.5 text-[#C26518]" strokeWidth={2.2} />
                 <span>• {slide.badge}</span>
               </div>
 
-              <h1 className="text-[29px] sm:text-[50px] xl:text-[56px] font-extrabold text-[#0C1B22] leading-[1.06] tracking-[-0.03em]">
+              <h1 className="text-[29px] sm:text-[50px] xl:text-[56px] font-extrabold text-[#3F2C1E] leading-[1.06] tracking-[-0.03em]">
                 {slide.titleLine1}
                 <br />
                 {slide.titleLine2}{' '}
                 <span className="relative inline-block">
                   <span
-                    className="italic font-semibold text-[#2563EB]"
+                    className="italic font-semibold pr-1.5 bg-gradient-to-r from-[#9A3412] via-[#C26518] to-[#D97706] bg-clip-text text-transparent"
                     style={{ fontFamily: 'var(--font-serif)' }}
                   >
                     {slide.accentWord}
@@ -225,11 +225,18 @@ export default function HeroSection() {
                     fill="none"
                     preserveAspectRatio="none"
                     aria-hidden="true"
-                    className="absolute left-0 -bottom-1 sm:-bottom-1.5 w-full h-2.5 sm:h-3 text-[#2563EB]"
+                    className="absolute left-0 -bottom-1 sm:-bottom-1.5 w-full h-2.5 sm:h-3"
                   >
+                    <defs>
+                      <linearGradient id="poshya-brush" x1="0" y1="0" x2="180" y2="0" gradientUnits="userSpaceOnUse">
+                        <stop offset="0%" stopColor="#9A3412" />
+                        <stop offset="55%" stopColor="#C26518" />
+                        <stop offset="100%" stopColor="#D97706" />
+                      </linearGradient>
+                    </defs>
                     <path
                       d="M3 9C48 2.5 118 2 177 8.5"
-                      stroke="currentColor"
+                      stroke="url(#poshya-brush)"
                       strokeWidth="3.2"
                       strokeLinecap="round"
                     />
@@ -237,7 +244,7 @@ export default function HeroSection() {
                 </span>
               </h1>
 
-              <p className="mt-2.5 sm:mt-4 text-[13px] sm:text-[15.5px] leading-snug sm:leading-relaxed text-[#3B4850] max-w-[410px] line-clamp-2 sm:line-clamp-none">
+              <p className="mt-2.5 sm:mt-4 text-[13px] sm:text-[15.5px] leading-snug sm:leading-relaxed text-[#564031] max-w-[410px] line-clamp-2 sm:line-clamp-none">
                 {slide.subtitle}
               </p>
 
@@ -245,7 +252,7 @@ export default function HeroSection() {
                 <button
                   type="button"
                   onClick={() => scrollTo(slide.ctaHref)}
-                  className="group inline-flex items-center gap-2 px-5 py-2.5 sm:px-7 sm:py-3.5 rounded-full bg-[#2563EB] hover:bg-[#1D4ED8] text-white text-[13px] sm:text-[14.5px] font-semibold shadow-[0_10px_24px_rgba(37,99,235,0.28)] hover:shadow-[0_14px_30px_rgba(37,99,235,0.38)] active:scale-[0.98] transition-all cursor-pointer"
+                  className="group inline-flex items-center gap-2 px-5 py-2.5 sm:px-7 sm:py-3.5 rounded-full bg-gradient-to-r from-[#3F2C1E] via-[#6D3F1C] to-[#B45309] hover:brightness-110 text-white text-[13px] sm:text-[14.5px] font-semibold shadow-[0_10px_24px_rgba(148,76,20,0.28)] hover:shadow-[0_14px_30px_rgba(148,76,20,0.38)] active:scale-[0.98] transition-all cursor-pointer"
                 >
                   <span>{slide.ctaLabel}</span>
                   <ArrowRight className="w-3.5 h-3.5 sm:w-4 sm:h-4 group-hover:translate-x-1 transition-transform" />
@@ -254,21 +261,21 @@ export default function HeroSection() {
                 <button
                   type="button"
                   onClick={() => scrollTo('#horeca')}
-                  className="hidden sm:inline-flex items-center px-6 py-3.5 rounded-full bg-white/90 hover:bg-white border border-[#DCE2E8] text-[#0C1B22] text-[14px] font-semibold shadow-xs transition-colors cursor-pointer"
+                  className="hidden sm:inline-flex items-center px-6 py-3.5 rounded-full bg-white/90 hover:bg-white border border-[#E5C9A8] text-[#3F2C1E] text-[14px] font-semibold shadow-xs transition-colors cursor-pointer"
                 >
                   HoReCa Bulk
                 </button>
               </div>
 
-              <div className="mt-6 hidden sm:flex flex-wrap items-center gap-x-5 gap-y-2 text-[12.5px] font-semibold text-[#2E3B42]">
+              <div className="mt-6 hidden sm:flex flex-wrap items-center gap-x-5 gap-y-2 text-[12.5px] font-semibold text-[#564031]">
                 {slide.highlights.map((item, i) => (
                   <span key={item} className="inline-flex items-center gap-1.5">
                     {i === 0 ? (
-                      <Leaf className="w-3.5 h-3.5 text-[#2563EB]" />
+                      <Leaf className="w-3.5 h-3.5 text-[#2F7A4D]" />
                     ) : i === 2 ? (
-                      <Star className="w-3.5 h-3.5 text-[#2563EB] fill-[#2563EB]" />
+                      <Star className="w-3.5 h-3.5 text-[#D97706] fill-[#D97706]" />
                     ) : (
-                      <ShieldCheck className="w-3.5 h-3.5 text-[#2563EB]" />
+                      <ShieldCheck className="w-3.5 h-3.5 text-[#C26518]" />
                     )}
                     <span>{item}</span>
                   </span>
@@ -301,7 +308,7 @@ export default function HeroSection() {
         type="button"
         onClick={() => setCurrent((p) => (p - 1 + SLIDES.length) % SLIDES.length)}
         aria-label="Previous slide"
-        className="hidden sm:flex absolute left-4 lg:left-5 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-white/95 hover:bg-[#2563EB] text-[#0C1B22] hover:text-white border border-[#E3E7EE] shadow-md items-center justify-center transition-all hover:scale-105 cursor-pointer z-20"
+        className="hidden sm:flex absolute left-4 lg:left-5 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-white/95 hover:bg-[#3F2C1E] text-[#3F2C1E] hover:text-white border border-[#E3E7EE] shadow-md items-center justify-center transition-all hover:scale-105 cursor-pointer z-20"
       >
         <ChevronLeft className="w-5 h-5" />
       </button>
@@ -310,7 +317,7 @@ export default function HeroSection() {
         type="button"
         onClick={() => setCurrent((p) => (p + 1) % SLIDES.length)}
         aria-label="Next slide"
-        className="hidden sm:flex absolute right-4 lg:right-5 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-white/95 hover:bg-[#2563EB] text-[#0C1B22] hover:text-white border border-[#E3E7EE] shadow-md items-center justify-center transition-all hover:scale-105 cursor-pointer z-20"
+        className="hidden sm:flex absolute right-4 lg:right-5 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-white/95 hover:bg-[#3F2C1E] text-[#3F2C1E] hover:text-white border border-[#E3E7EE] shadow-md items-center justify-center transition-all hover:scale-105 cursor-pointer z-20"
       >
         <ChevronRight className="w-5 h-5" />
       </button>
@@ -326,8 +333,8 @@ export default function HeroSection() {
               onClick={() => setCurrent(idx)}
               aria-label={`Go to slide ${idx + 1}`}
               className={`relative h-2 sm:h-2.5 rounded-full overflow-hidden transition-all cursor-pointer ${isActive
-                  ? 'w-7 sm:w-9 bg-[#BFDBFE]'
-                  : 'w-2 sm:w-2.5 bg-white/90 border border-[#B8C2CC] hover:border-[#2563EB]'
+                  ? 'w-7 sm:w-9 bg-[#E2D6C7]'
+                  : 'w-2 sm:w-2.5 bg-white/90 border border-[#B8C2CC] hover:border-[#3F2C1E]'
                 }`}
             >
               {isActive && (
@@ -339,7 +346,7 @@ export default function HeroSection() {
                     duration: paused ? 0.2 : SLIDE_DURATION_MS / 1000,
                     ease: 'linear',
                   }}
-                  className="absolute inset-y-0 left-0 bg-[#2563EB] rounded-full"
+                  className="absolute inset-y-0 left-0 bg-gradient-to-r from-[#C26518] to-[#3F2C1E] rounded-full"
                 />
               )}
             </button>

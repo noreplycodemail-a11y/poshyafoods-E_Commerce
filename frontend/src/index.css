@@ -3,10 +3,10 @@
 @theme {
   --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
   --font-serif: "Fraunces", ui-serif, Georgia, serif;
-  --color-brand: #2563EB;
-  --color-brand-dark: #1D4ED8;
-  --color-brand-soft: #EFF6FF;
-  --color-ink: #0C1B22;
+  --color-brand: #3F2C1E;
+  --color-brand-dark: #2A1C12;
+  --color-brand-soft: #F7F3EC;
+  --color-ink: #3F2C1E;
   --color-surface: #F6F7FB;
   --color-card: #F8F8F8;
 }
