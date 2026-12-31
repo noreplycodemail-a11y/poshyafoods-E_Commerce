@@ -48,7 +48,7 @@ const NAV_LINKS = [
   { id: 'shop', label: 'Shop', page: 'shop' },
   { id: 'categories', label: 'Categories', page: 'shop', hasDropdown: true },
   { id: 'about', label: 'About', page: 'about' },
-  // { id: 'horeca', label: 'HoReCa', page: 'horeca' },
+  { id: 'horeca', label: 'HoReCa', page: 'horeca' },
   { id: 'contact', label: 'Contact', page: 'contact' },
 ];
 
